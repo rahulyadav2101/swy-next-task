@@ -1,0 +1,28 @@
+# Python environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Streamlit config & secrets
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+triage_history.db
+__pycache__/
+*.pyc
